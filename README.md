@@ -1,5 +1,5 @@
 # fcc-javascript-cert
-**Status:** 🟡 In Progress (34% complete)
+**Status:** 🟡 In Progress (64% complete)
 
 ## Current Progress
 
@@ -10,7 +10,7 @@
 - [x] Arrays (34/34)
 - [x] Objects (61/61)
 - [x] Loops (185/185) 
-- [ ] JavaScript Fundamentals Review (12/33)
+- [x] JavaScript Fundamentals Review (33/33)
 - [ ] Higher Order Functions and Callbacks (0/36)
 - [ ] DOM Manipulation and Events (0/87)
 - [ ] JavaScript and Accessibility (0/42)
